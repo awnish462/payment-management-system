@@ -11,6 +11,8 @@
     <packaging>jar</packaging>
 
     <name>common</name>
+    <description>Shared event contracts (DTOs) used across services</description>
+
     <url>http://maven.apache.org</url>
 
     <properties>
@@ -18,6 +20,10 @@
     </properties>
 
     <dependencies>
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-annotations</artifactId>
+        </dependency>
         <dependency>
             <groupId>junit</groupId>
             <artifactId>junit</artifactId>

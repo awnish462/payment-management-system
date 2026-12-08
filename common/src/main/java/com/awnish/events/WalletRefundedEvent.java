@@ -1,4 +1,14 @@
 package com.awnish.events;
 
-public class WalletRefunded {
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+
+import java.util.UUID;
+
+@JsonIgnoreProperties(ignoreUnknown = true)
+public record WalletRefundedEvent(
+        UUID transactionId,
+        UUID fromWalletId,
+        long amountMinor,
+        String currency
+) {
 }

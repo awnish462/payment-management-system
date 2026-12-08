@@ -1,0 +1,3 @@
+CREATE DATABASE wallet_db;
+CREATE DATABASE txn_db;
+CREATE DATABASE notif_db;

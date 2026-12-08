@@ -1,4 +1,15 @@
 package com.awnish.events;
 
-public class WalletDebitedEvent {
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+
+import java.util.UUID;
+
+@JsonIgnoreProperties(ignoreUnknown = true)
+public record WalletDebitedEvent(
+        UUID transactionId,
+        UUID fromWalletId,
+        UUID toWalletId,
+        long amountMinor,
+        String currency
+) {
 }

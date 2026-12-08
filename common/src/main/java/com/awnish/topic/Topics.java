@@ -1,4 +1,4 @@
-package com.awnish.events.topic;
+package com.awnish.topic;
 
 public final class Topics {
 
